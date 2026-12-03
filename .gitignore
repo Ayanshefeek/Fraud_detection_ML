@@ -1,0 +1,18 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.env
+
+# Dataset: large, and it belongs on Kaggle, not in the repo
+data/
+*.csv
+*.zip
+*.parquet
+!model_artifacts/*.csv
+
+# Experiment tracking output
+mlruns/
+mlflow.db

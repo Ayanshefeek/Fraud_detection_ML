@@ -1,0 +1,34 @@
+{
+  "model": "Tuned robust model",
+  "computed_on": "validation set",
+  "presets": {
+    "High sensitivity": {
+      "review_cost": 100,
+      "threshold": 0.01795048858468549,
+      "alerts_per_100k_transactions": 1179.164971598186,
+      "precision": 0.2619473549706108,
+      "recall": 0.9990253411306043
+    },
+    "Balanced (default)": {
+      "review_cost": 1000,
+      "threshold": 0.27561143757606843,
+      "alerts_per_100k_transactions": 628.004038029803,
+      "precision": 0.4870441458733205,
+      "recall": 0.9892787524366472
+    },
+    "Strict": {
+      "review_cost": 10000,
+      "threshold": 0.7176101010102566,
+      "alerts_per_100k_transactions": 455.03171661468457,
+      "precision": 0.6589403973509934,
+      "recall": 0.969785575048733
+    },
+    "Very strict": {
+      "review_cost": 100000,
+      "threshold": 0.9809755966644227,
+      "alerts_per_100k_transactions": 278.1419035995721,
+      "precision": 0.9458288190682557,
+      "recall": 0.8508771929824561
+    }
+  }
+}
